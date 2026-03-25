@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Recommendation System using Deep Learning</title>
+  <meta name="description" content="A clean, professional technical blog on movie recommendation systems using deep learning.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Simple top navigation for the blog experience -->
+  <header class="site-header" id="top">
+    <div class="page-shell nav-wrap">
+      <a href="index.html" class="brand">TechNotes</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <!-- Single-column technical article content -->
+    <article class="blog-article">
+      <header class="article-header">
+        <p class="meta-line">Deep Learning | Recommender Systems</p>
+        <h1>Movie Recommendation System using Deep Learning</h1>
+        <p class="author-line">By Santhosh | March 25, 2026</p>
+      </header>
+
+      <section>
+        <h2>Introduction</h2>
+        <p>
+          A <strong>movie recommendation system</strong> helps users discover films that match their interests.
+          Streaming services rely on recommendation engines to reduce search time and improve viewer satisfaction.
+          Without recommendations, users often face overwhelming content catalogs.
+        </p>
+      </section>
+
+      <section>
+        <h2>1. What is a Recommendation System?</h2>
+        <p>
+          A recommendation system is a machine learning solution that predicts what a user is likely to watch,
+          click, or purchase. Its purpose is to provide <strong>relevant and personalized content</strong> by
+          learning from user behavior and item characteristics.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Types of Recommendation Systems</h2>
+        <h3>Content-Based Filtering</h3>
+        <p>
+          Recommends movies similar to what a user liked before, based on features such as genre, cast, keywords,
+          and storyline embeddings.
+        </p>
+
+        <h3>Collaborative Filtering</h3>
+        <p>
+          Uses interactions from many users to find similar taste patterns. If users with similar behavior liked a
+          movie, the system recommends it.
+        </p>
+
+        <h3>Hybrid Methods</h3>
+        <p>
+          Combines content-based and collaborative techniques to improve accuracy and handle weaknesses of individual
+          methods.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Role of Deep Learning</h2>
+        <p>
+          <strong>Deep learning</strong> improves recommendations by learning complex nonlinear patterns in user-item
+          interactions.
+        </p>
+        <ul>
+          <li><strong>Neural Networks</strong> model hidden relationships between user preferences and movies.</li>
+          <li><strong>Embeddings</strong> represent users and movies as dense vectors that capture semantic similarity.</li>
+          <li><strong>User-Item Interaction Models</strong> predict ratings or watch probability from learned features.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. How It Works</h2>
+        <ol>
+          <li><strong>Data Collection:</strong> Gather user ratings, watch history, clicks, likes, and search activity.</li>
+          <li><strong>Data Preprocessing:</strong> Clean data, encode categorical fields, normalize values, and split datasets.</li>
+          <li><strong>Model Training:</strong> Train deep models on historical user-item interactions.</li>
+          <li><strong>Generating Recommendations:</strong> Rank unseen movies and serve top suggestions for each user.</li>
+        </ol>
+
+        <!-- Placeholder for a future system flow image/diagram -->
+        <figure class="placeholder-box" aria-label="Recommendation system flow diagram placeholder">
+          <div class="placeholder-title">Image Placeholder</div>
+          <p>Recommendation Flow: User Activity -> Feature Processing -> Deep Model -> Ranked Suggestions</p>
+        </figure>
+      </section>
+
+      <section>
+        <h2>5. Real-World Applications</h2>
+        <ul>
+          <li><strong>Netflix:</strong> Personalized movie and series suggestions based on viewing patterns.</li>
+          <li><strong>YouTube:</strong> Video recommendation feeds based on engagement and watch behavior.</li>
+          <li><strong>E-commerce Platforms:</strong> Product recommendations using behavior and preference signals.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Advantages</h2>
+        <ul>
+          <li><strong>Personalized Suggestions:</strong> Content is tailored to each user profile.</li>
+          <li><strong>Improved User Experience:</strong> Faster discovery of relevant content.</li>
+          <li><strong>Better Engagement:</strong> Higher watch time, retention, and platform interaction.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. Challenges</h2>
+        <ul>
+          <li><strong>Cold Start Problem:</strong> Limited data for new users or new movies.</li>
+          <li><strong>Data Sparsity:</strong> Most users rate only a small fraction of available items.</li>
+          <li><strong>Privacy Concerns:</strong> Recommender systems require responsible handling of user data.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Conclusion</h2>
+        <p>
+          Deep learning based recommendation systems are essential for modern digital platforms. They improve
+          personalization, increase engagement, and make large content libraries usable. As models become more
+          explainable and privacy-aware, recommendation systems will continue to shape the future of content discovery.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell footer-wrap">
+      <p>Author: Santhosh | Technical Blog Series</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">Back to Top</button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
